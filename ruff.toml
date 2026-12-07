@@ -1,0 +1,14 @@
+line-length = 100
+
+[lint]
+select = ["ALL"]
+ignore = [
+    "D203",    # konflikt z D211 (pusta linia przed docstringiem klasy)
+    "D213",    # konflikt z D212 (gdzie zaczyna się opis w docstringu)
+    "COM812",  # konflikt z formatterem ruff format
+    "CPY001",  # wymaga nagłówka z prawami autorskimi w każdym pliku
+]
+
+[lint.per-file-ignores]
+"tests/**" = ["S101", "PLR2004", "D", "ANN201", "INP001"]
+"main*.py" = ["T201"]
